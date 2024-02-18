@@ -1,0 +1,3 @@
+# WTFPYTHON
+I have chosen the **wtfpython** repository (sorry for the language of the repo) since I have been learning Python and the examples of the repository through scripts becomes helpful. Learning a new language can be hard especially if you are a beginner, you need to set up the environment with the IDE language requires. However, this repository helps us to skip some of the confusing part. All you need is to clone the repository and go through the examples. Since the repository has already created the environment for us, we do not need to worry about the structure of the codebase. 
+## First Glance onto the Repo
