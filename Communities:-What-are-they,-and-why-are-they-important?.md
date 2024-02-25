@@ -13,8 +13,12 @@ Creating an online community platform can be troublesome. First of all, if there
 
 * Rules of [Contagious Laughter](https://www.reddit.com/r/ContagiousLaughter/):
 ![Screenshot from 2024-02-25 13-16-30](https://github.com/niloaydin/SWE-573-HW/assets/95232568/05193382-3f56-4702-8fe7-04cea44f87b5)
+
+
 * Rules of [Tattoos](https://www.reddit.com/r/tattoos/):
 ![Screenshot from 2024-02-25 13-16-14](https://github.com/niloaydin/SWE-573-HW/assets/95232568/b5a2f4de-f764-4899-b3d7-e85ce0733a40)
+
+
 * Rules of [Netflix Best of](https://www.reddit.com/r/NetflixBestOf/):
 ![Screenshot from 2024-02-25 13-17-15](https://github.com/niloaydin/SWE-573-HW/assets/95232568/2baae66a-c463-48dd-90db-73a46f59703c)
 
