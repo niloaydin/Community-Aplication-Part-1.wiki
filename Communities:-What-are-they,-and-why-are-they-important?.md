@@ -12,14 +12,18 @@ Yet, Reddit is not the only popular online community. There are other communitie
 Creating an online community platform can be troublesome. First of all, if there will be subcommunities, the communication modal will differ. In Reddit's example, every subcommunities requires different rules for the community. For example, one of the community requires a title in a post while the other requires headline. Below are the examples of different requirements for different subcommunities in Reddit.
 
 * Rules of [Contagious Laughter](https://www.reddit.com/r/ContagiousLaughter/):
+
+
 ![Screenshot from 2024-02-25 13-16-30](https://github.com/niloaydin/SWE-573-HW/assets/95232568/05193382-3f56-4702-8fe7-04cea44f87b5)
 
-
 * Rules of [Tattoos](https://www.reddit.com/r/tattoos/):
+
+
 ![Screenshot from 2024-02-25 13-16-14](https://github.com/niloaydin/SWE-573-HW/assets/95232568/b5a2f4de-f764-4899-b3d7-e85ce0733a40)
 
-
 * Rules of [Netflix Best of](https://www.reddit.com/r/NetflixBestOf/):
+
+
 ![Screenshot from 2024-02-25 13-17-15](https://github.com/niloaydin/SWE-573-HW/assets/95232568/2baae66a-c463-48dd-90db-73a46f59703c)
 
 
