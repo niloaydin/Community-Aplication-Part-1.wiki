@@ -7,3 +7,4 @@ Communities are for individuals to gather and share common interest with each ot
 4. Reddit is famous for its fun and amusing content. Users share jokes, memes, and funny stories.
 5. Reddit provides a strong sense of community and support among its users. Numerous subreddits offer a safe environment for people to share personal stories, seek advice, or offer support to others facing similar challenges which creates sense of belonging for users.
 
+Yet, Reddis is not the only popular online community. There are other communities with similar goal yet different features. The common ground of these communities are not different from the 5 bullet points that were provided above. Finding people that share the same interest as you is not always easy. There are restrictions like location, or even being shy. Online communities, however creates an area to be more expressive since they are anonymous. 
