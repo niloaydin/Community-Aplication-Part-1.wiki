@@ -26,5 +26,14 @@ Creating an online community platform can be troublesome. First of all, if there
 
 ![Screenshot from 2024-02-25 13-17-15](https://github.com/niloaydin/SWE-573-HW/assets/95232568/2baae66a-c463-48dd-90db-73a46f59703c)
 
+## Elicitation Questions
 
+This uncovers the fact that different communities requires different requirements. Below are the requirement elicitation questions for an online community platform:
 
+1. Do you use any online community platforms like Reddit, Quora, 9Gag, etc?
+2. If you use any of these platforms, what urges you to use that specific platform? If not, what are the reasons for not using online community platforms?
+3. What do you look for in an online community platform? Can you list 5 most important must-have features for you?
+4. What are your interests? If you need to pursue a community based on those interests, what kind of communication model you would like to have? For example, Discord mainly gathers gamers in which they can chat, have a call or video call.
+5. If you already use an online community platform, can you specify the inadequacies that you have observed?
+6. If you were to join or even create an online community, what would be the 5 things you would be looking for initially?
+7. Do you think rules and regulations are important in a community? Can you state your perspective on this topics, and can you specify rules that you would approve or disapprove?
