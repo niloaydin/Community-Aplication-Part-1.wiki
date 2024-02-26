@@ -37,3 +37,6 @@ This uncovers the fact that different communities requires different requirement
 5. If you already use an online community platform, can you specify the inadequacies that you have observed?
 6. If you were to join or even create an online community, what would be the 5 things you would be looking for initially?
 7. Do you think rules and regulations are important in a community? Can you state your perspective on this topics, and can you specify rules that you would approve or disapprove?
+8. For what purposes do you use or would you use online community platforms, could you specify please?
+9. Do you think you have an access to an online community that you desire right now?
+10. If you have created an online community, what kind of rules and space you would originate?
