@@ -35,6 +35,7 @@ In this page, we discuss the functional requirements regarding creating a Commun
 * **F31**: The system shall allow users to delete their accounts.
 * **F32**: The system shall provide sorting mechanism for posts in a community. 
 * **F33**: The system shall not let Creator to delete the community, but instead shall let Creator to archive the community.
+* **F34**: The system shall not put a character-limit for a post.
 
 
 
