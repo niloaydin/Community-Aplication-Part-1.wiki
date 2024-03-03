@@ -38,12 +38,14 @@ In this page, we discuss the functional requirements regarding creating a Commun
 * **F34**: The system shall not put a character-limit for a post.
 
 
-## Basics Use-Cases for Creating a Community and Publishing a Post
+## Basics Use Cases for Creating a Community and Publishing a Post
 
-Use-Case 1: Creating a Community for Tv Shows
+Use Case 1: Creating a Community for Tv Shows
+
 ![community](https://github.com/niloaydin/SWE-573-HW/assets/95232568/e6650824-b5b6-4a9a-bf7e-5a3205f244f8)
 
-Use-Case 2: Publishing a Post in a Community
+Use Case 2: Publishing a Post in a Community
+
 ![share_post](https://github.com/niloaydin/SWE-573-HW/assets/95232568/f826fe87-af96-43c6-959a-0546de37fd7f)
 
 
