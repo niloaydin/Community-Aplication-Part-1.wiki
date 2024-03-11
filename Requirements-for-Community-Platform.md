@@ -36,6 +36,7 @@ In this page, we discuss the functional requirements regarding creating a Commun
 * **F32**: The system shall provide sorting mechanism for posts in a community. 
 * **F33**: The system shall not let Creator to delete the community, but instead shall let Creator to archive the community.
 * **F34**: The system shall not put a character-limit for a post.
+* **F35**: The system shall let owners to create different schemas for different kind of posts.
 
 ## User Stories
 ### Creating a Community
