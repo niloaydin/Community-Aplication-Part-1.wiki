@@ -24,8 +24,8 @@ In this page, we discuss the functional requirements regarding creating a Commun
 * **F19**: The system shall allow moderators to kick users from the community.
 * **F20**: The system shall not allow the same user who was kicked out from the community join again into the same community.
 * **F21**: If the community is public, the system shall allow users to join community without acceptance from moderators or owner.
-* **F23**: If the system is private, the system shall let users to join community via invitation.
-* **F24**: The system shall have a mechanism for users to generate invitation secret through which new user will provide while sending a request to attend a private community.
+* **F23**: If the community is private, the system shall let users to join community via invitation.
+* **F24**: If the community is private, the system shall have a mechanism for users to generate invitation secret through which new user will provide while sending a request to attend a private community.
 * **F25**: The system shall allow communities have multiple **moderators** while allowing only one **owner**.
 * **F26**: The system shall not allow moderators to kick another moderator, only the owner can kick moderators.
 * **F27**: The system shall allow owner to give up their role without transferring to another person as an owner.
