@@ -37,16 +37,23 @@ In this page, we discuss the functional requirements regarding creating a Commun
 * **F33**: The system shall not let Creator to delete the community, but instead shall let Creator to archive the community.
 * **F34**: The system shall not put a character-limit for a post.
 
+## User Stories
+### Creating a Community
+Mertkan is interested in Formula 1. He likes watching and following Formula 1 races and news. He wants to find people who follow Formula 1 races like himself on the internet. To do this, he joins a Community Platform and wants to create a community for Formula 1. After clicking on the Create Community button, he sees the fields to be filled for the community to be created. He determines the name of the community, its description, different post structures within the community, and whether the community will be public or private. After filling out the fields, he clicks the Create button and the community is created. Since he created the community himself, he becomes the community owner.
+
+### Sharing Post in Community
+Nilay sees the public Formula 1 community and decides to join. She is looking for a friend to watch the Formula 1 race happening the next day. She clicks on the "Find Friend" post structure within the community and creates a post. To create the post, she enters the title, when the race will take place, and where the race will be watched, and then shares the post.
+
 
 ## Basics Use Cases for Creating a Community and Publishing a Post
 
-**Use Case 1: Creating a Community for Tv Shows**
+**Diagram 1: Creating a Community for Tv Shows**
 
 
 ![community](https://github.com/niloaydin/SWE-573-HW/assets/95232568/e6650824-b5b6-4a9a-bf7e-5a3205f244f8)
 
 
-**Use Case 2: Publishing a Post in a Community**
+**Diagram 2: Publishing a Post in a Community**
 
 
 ![share_post](https://github.com/niloaydin/SWE-573-HW/assets/95232568/f826fe87-af96-43c6-959a-0546de37fd7f)
