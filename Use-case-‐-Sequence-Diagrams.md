@@ -5,4 +5,5 @@
 
 ## Sequence Diagram for Community Platform
 
-![swe573-sequence drawio](https://github.com/niloaydin/SWE-573-HW/assets/95232568/f61f0dfb-3103-433b-85af-fee1775f9338)
+![sequence](https://github.com/niloaydin/SWE-573-HW/assets/95232568/dab396d7-c898-45e6-b18b-e5248bc4f39d)
+
