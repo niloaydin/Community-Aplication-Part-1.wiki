@@ -1,6 +1,7 @@
 ## Use Case Diagram for Community Platform
 
-![swe573-usecase-nilo drawio](https://github.com/niloaydin/SWE-573-HW/assets/95232568/9c199210-1d44-43cd-be5d-547ac44f8bd1)
+![swe573-usecase](https://github.com/niloaydin/SWE-573-HW/assets/95232568/11f498ad-ccab-4e10-a9e3-268d54030410)
+
 
 ## Sequence Diagram for Community Platform
 
